@@ -1,0 +1,60 @@
+.contact {
+  background: #0b2f5c;
+  color: #fff;
+}
+
+.contact__layout {
+  display: grid;
+  gap: 2.5rem;
+}
+
+.contact__info h3 {
+  margin-top: 0;
+  font-size: clamp(1.8rem, 2vw + 1rem, 2.4rem);
+}
+
+.contact__info p {
+  margin: 0.75rem 0 1.5rem;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.contact__grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.label {
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.6);
+  margin-bottom: 0.35rem;
+}
+
+.address,
+.contact__grid a {
+  margin: 0;
+  color: #fff;
+  font-weight: 600;
+}
+
+.contact__map iframe {
+  width: 100%;
+  min-height: 320px;
+  border: none;
+  border-radius: 1.2rem;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+}
+
+@media (min-width: 900px) {
+  .contact__layout {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+
+  .contact__map iframe {
+    min-height: 380px;
+  }
+}

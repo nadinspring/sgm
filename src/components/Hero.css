@@ -1,0 +1,79 @@
+.hero {
+  background: radial-gradient(circle at top left, rgba(19, 128, 209, 0.15), transparent 45%),
+    #e7f1fb;
+}
+
+.hero__content {
+  display: grid;
+  gap: 3rem;
+  align-items: center;
+}
+
+.hero__copy h2 {
+  margin: 0;
+  font-size: clamp(2.2rem, 2.5vw + 1.4rem, 3.2rem);
+  color: #05264a;
+}
+
+.hero__copy p {
+  margin: 1rem 0;
+  color: rgba(5, 38, 74, 0.78);
+  font-size: 1.05rem;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 0.25em;
+  font-size: 0.8rem;
+  color: #1380d1;
+  margin: 0 0 1rem;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.5rem;
+  align-items: center;
+}
+
+.secondary {
+  font-weight: 600;
+  color: #0f4c92;
+}
+
+.hero__stats {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.stat-card {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 1.25rem;
+  box-shadow: 0 12px 30px rgba(9, 60, 124, 0.12);
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.stat-value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #093c7c;
+}
+
+.stat-label {
+  color: rgba(9, 60, 124, 0.6);
+  font-size: 0.95rem;
+}
+
+@media (min-width: 900px) {
+  .hero__content {
+    grid-template-columns: 1.1fr 0.9fr;
+  }
+
+  .hero__stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

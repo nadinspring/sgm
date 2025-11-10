@@ -1,0 +1,33 @@
+.capabilities {
+  background: linear-gradient(180deg, #e9f3ff 0%, #f5f7fa 100%);
+}
+
+.capabilities__grid {
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.capability-card {
+  background: #fff;
+  border-radius: 1.2rem;
+  padding: 1.8rem;
+  display: grid;
+  gap: 0.65rem;
+  border: 1px solid rgba(9, 60, 124, 0.1);
+  box-shadow: 0 12px 24px rgba(9, 60, 124, 0.12);
+  transition: transform 0.2s ease;
+}
+
+.capability-card:hover {
+  transform: translateY(-4px);
+}
+
+.capability-card h4 {
+  margin: 0;
+  font-size: 1.15rem;
+  color: #093c7c;
+}
+
+.capability-card p {
+  margin: 0;
+  color: rgba(9, 60, 124, 0.7);
+}
