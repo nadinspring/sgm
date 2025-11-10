@@ -1,0 +1,49 @@
+.leadership {
+  background: #fff;
+}
+
+.section-header {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 3rem;
+}
+
+.section-header h3 {
+  margin: 0;
+  font-size: clamp(1.8rem, 2vw + 1rem, 2.4rem);
+  color: #05264a;
+}
+
+.section-header p {
+  color: rgba(5, 38, 74, 0.7);
+  font-size: 1.05rem;
+}
+
+.leadership__grid {
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.leader-card {
+  background: linear-gradient(135deg, rgba(9, 60, 124, 0.08), rgba(19, 128, 209, 0.08));
+  border-radius: 1.25rem;
+  padding: 2rem;
+  display: grid;
+  gap: 0.75rem;
+  border: 1px solid rgba(9, 60, 124, 0.12);
+}
+
+.leader-card h4 {
+  margin: 0;
+  font-size: 1.3rem;
+  color: #0b2f5c;
+}
+
+.leader-role {
+  font-weight: 600;
+  color: #1380d1;
+}
+
+.leader-card p {
+  margin: 0;
+  color: rgba(11, 47, 92, 0.75);
+}
